@@ -11,10 +11,10 @@
 ---
 
 ### 🚀 About Me
-- 🔹 **Data Scientist** | Data Science Engineer | AI Prompt Engineer skilled in **Python, SQL/MySQL, Microsoft Excel, Power BI, and Tableau**
-- 🔹 Experienced in **database design, data cleaning, DAX, data visualization, and analytical problem-solving**
-- 🔹 Hands-on experience building **Salesforce CRM apps, Flow Builder automations, reports & operational dashboards**
-- 🔹 Exploring Product Management & AI-driven Decision Making
+-  **Data Scientist** | Data Science Engineer | AI Prompt Engineer skilled in **Python, SQL/MySQL, Microsoft Excel, Power BI, and Tableau**
+-  Experienced in **database design, data cleaning, DAX, data visualization, and analytical problem-solving**
+-  Hands-on experience building **Salesforce CRM apps, Flow Builder automations, reports & operational dashboards**
+-  Exploring Product Management & AI-driven Decision Making
 ---
 
 ### 🛠️ Tech Stack
@@ -30,9 +30,9 @@
 ---
 
 ### 📌 Featured Projects
-- 🔹 **[Shipment Tracking & Inventory Visibility](https://github.com/gladvikar/Shipment-Tracking-and-Inventory-Visibility-)** — Centralized Salesforce logistics platform with Flow Builder automation, custom objects, and real-time inventory/shipment dashboards.
-- 🔹 **[Spendly Tracker](https://github.com/gladvikar/Spendly-Tracker)** — Expense tracking application.
-- 🔹 **[Dog Breed Classification Workshop](https://github.com/gladvikar/Dog_Breed_Classification_Workshop.ipynb)** — Machine learning image classification notebook.
+-  **[Shipment Tracking & Inventory Visibility](https://github.com/gladvikar/Shipment-Tracking-and-Inventory-Visibility-)** — Centralized Salesforce logistics platform with Flow Builder automation, custom objects, and real-time inventory/shipment dashboards.
+-  **[Spendly Tracker](https://github.com/gladvikar/Spendly-Tracker)** — Expense tracking application.
+-  **[Dog Breed Classification Workshop](https://github.com/gladvikar/Dog_Breed_Classification_Workshop.ipynb)** — Machine learning image classification notebook.
 - 💡 See all projects in my [Repositories](https://github.com/gladvikar?tab=repositories).
 
 ---
